@@ -1,0 +1,12 @@
+{
+  "name": "projeto-api-tickets",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de Tickets",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Leonel Salgueiro",
+  "license": "ISC"
+}
