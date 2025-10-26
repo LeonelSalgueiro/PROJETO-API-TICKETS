@@ -1,1 +1,13 @@
-{}
+{
+  "tickets": [
+    {
+      "id": "bf9661f0-67c2-49ba-8b7c-a93660aeab95",
+      "equipment": "Computer",
+      "description": "Computer dont work.",
+      "user_name": "Leonel Salgueiro",
+      "status": "open",
+      "create_at": "2025-10-26T15:17:47.901Z",
+      "updated_at": "2025-10-26T15:17:47.901Z"
+    }
+  ]
+}
